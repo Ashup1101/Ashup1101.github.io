@@ -145,6 +145,7 @@ a {
 
 .nav {
   display: flex;
+  align-items: center;
   gap: 1rem;
   margin-right: 0.85rem;
   color: var(--muted);
@@ -154,6 +155,48 @@ a {
 .nav a:hover,
 .nav a:focus-visible {
   color: var(--accent);
+}
+
+.nav-resume {
+  display: inline-flex;
+  align-items: center;
+  align-self: center;
+  gap: 0.38rem;
+  min-height: 2.5rem;
+  padding: 0.45rem 0.78rem;
+  border: 1px solid rgba(42, 57, 79, 0.14);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.78);
+  color: var(--text);
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    background 180ms ease,
+    color 180ms ease;
+}
+
+.nav-resume:hover,
+.nav-resume:focus-visible {
+  transform: translateY(-1px);
+  border-color: rgba(31, 75, 117, 0.25);
+  background: rgba(255, 255, 255, 0.96);
+  color: var(--accent-2);
+}
+
+.nav-resume-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 0.95rem;
+  height: 0.95rem;
+}
+
+.nav-resume-icon svg {
+  width: 100%;
+  height: 100%;
+  fill: currentColor;
 }
 
 .container {
@@ -402,10 +445,16 @@ a {
 }
 
 .hero-facts {
+  display: grid;
+  gap: 0.5rem;
   margin-top: 1.1rem;
 }
 
 .fact-chip {
+  display: grid;
+  grid-template-columns: 0.7rem minmax(0, 1fr);
+  align-items: start;
+  column-gap: 0.55rem;
   padding: 0;
   border: 0;
   border-radius: 0;
@@ -413,12 +462,13 @@ a {
   color: var(--muted);
   font-size: 0.95rem;
   font-weight: 700;
+  line-height: 1.45;
   box-shadow: none;
 }
 
 .fact-chip::before {
   content: "•";
-  margin-right: 0.45rem;
+  display: block;
   color: var(--accent);
 }
 
@@ -1318,6 +1368,12 @@ a {
     font-size: 0.86rem;
   }
 
+  .nav-resume {
+    min-height: 2.3rem;
+    padding: 0.4rem 0.62rem;
+    font-size: 0.84rem;
+  }
+
   .container {
     padding-top: 2.5rem;
   }
@@ -1375,7 +1431,6 @@ a {
   }
 
   .fact-chip {
-    display: block;
     width: 100%;
     font-size: 0.94rem;
     line-height: 1.45;
@@ -1574,6 +1629,11 @@ a {
     flex: 0 0 auto;
     white-space: nowrap;
     font-size: 0.9rem;
+  }
+
+  .nav-resume {
+    min-height: 2.2rem;
+    padding: 0.38rem 0.56rem;
   }
 
   .skill-logo-card {
