@@ -1364,9 +1364,21 @@ a {
     line-height: 1.7;
   }
 
-  .hero-facts,
   .pill-row {
     gap: 0.4rem 0.8rem;
+  }
+
+  .hero-facts {
+    display: grid;
+    gap: 0.45rem;
+    margin-top: 0.95rem;
+  }
+
+  .fact-chip {
+    display: block;
+    width: 100%;
+    font-size: 0.94rem;
+    line-height: 1.45;
   }
 
   .opportunity-banner {
@@ -1500,6 +1512,14 @@ a {
 
   .profile-card {
     padding: 0.72rem;
+  }
+
+  .hero-facts {
+    gap: 0.4rem;
+  }
+
+  .fact-chip {
+    font-size: 0.9rem;
   }
 
   .profile-image {
