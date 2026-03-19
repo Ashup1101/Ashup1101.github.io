@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ashlesh Upganlawar | Portfolio</title>
+    <meta
+      name="description"
+      content="Ashlesh Upganlawar's portfolio featuring analytics, machine learning, and data engineering projects, experience, education, and skillset."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" id="scroll-progress"></div>
+    <div class="page-shell">
+      <div class="ambient ambient-left"></div>
+      <div class="ambient ambient-right"></div>
+      <div class="ambient ambient-center"></div>
+
+      <header class="topbar">
+        <a class="brand" href="#home">Ashlesh Upganlawar / AI & Data</a>
+        <nav class="nav">
+          <a href="#about">About</a>
+          <a href="#timeline">Experience</a>
+          <a href="#work">Projects</a>
+          <a href="#publications">Publication</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <main class="container" id="home">
+        <a class="publication-banner reveal" id="publication-banner" href="#" target="_blank" rel="noreferrer">
+          <span class="publication-badge" aria-hidden="true">
+            <span class="publication-badge-top">IEEE</span>
+            <span class="publication-badge-bottom">Xplore</span>
+          </span>
+          <span class="publication-banner-copy">
+            <span class="publication-banner-label">Featured publication</span>
+            <span class="publication-banner-title" id="publication-banner-title">View my IEEE publication</span>
+          </span>
+          <span class="publication-banner-cta">Read paper</span>
+        </a>
+
+        <section class="hero reveal">
+          <div class="hero-layout">
+            <div class="hero-copy-block">
+              <div class="opportunity-banner opportunity-banner-top">
+                <span class="opportunity-dot" aria-hidden="true"></span>
+                <span class="opportunity-label">Open to work</span>
+                <span class="opportunity-meta">AI Engineer, ML Engineer, Data Scientist, and Analyst roles</span>
+              </div>
+              <h1 class="hero-title">
+                Turning messy real-world data into
+                <span id="hero-name" class="accent-text">Your Name</span>
+              </h1>
+              <p id="hero-bio" class="hero-copy">
+                I design and build thoughtful digital experiences with a focus on clarity, motion,
+                and meaningful product details.
+              </p>
+              <div class="hero-facts" id="hero-facts"></div>
+            </div>
+
+            <aside class="profile-card">
+              <div class="iu-badge" aria-label="Indiana University Bloomington">
+                <div class="iu-badge-copy">
+                  <span class="iu-badge-title">Indiana University Bloomington</span>
+                  <span class="iu-badge-subtitle">MS Data Science</span>
+                </div>
+              </div>
+              <img id="profile-image" class="profile-image" src="" alt="Profile portrait" />
+              <div class="profile-meta">
+                <p id="profile-role" class="profile-role">Data Analyst</p>
+                <p id="profile-location" class="profile-location">Bloomington, Indiana</p>
+              </div>
+              <div class="profile-details">
+                <div class="detail-row">
+                  <span class="detail-label">Email</span>
+                  <a id="profile-email" class="detail-value" href="mailto:hello@example.com"
+                    >hello@example.com</a
+                  >
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Focus</span>
+                  <span id="profile-focus" class="detail-value">Analytics, ML, BI</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Resume</span>
+                  <a id="profile-resume" class="detail-value" href="#" target="_blank"
+                    >Open PDF</a
+                  >
+                </div>
+              </div>
+              <div class="profile-links" id="profile-links"></div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="section reveal" id="about">
+          <div class="about-education-grid">
+            <div>
+              <div class="section-head">
+                <p class="section-kicker">About</p>
+                <h2>Who I am and how I work.</h2>
+              </div>
+              <div class="about-card">
+                <p id="about-copy"></p>
+                <div class="pill-row" id="skill-pills"></div>
+              </div>
+            </div>
+
+            <div id="education">
+              <div class="section-head compact">
+                <p class="section-kicker">Education</p>
+                <h2>Education and training.</h2>
+              </div>
+              <div class="stack-list" id="education-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section reveal" id="timeline">
+          <div class="section-head">
+            <p class="section-kicker">Experience</p>
+            <h2>Where I’ve worked.</h2>
+          </div>
+          <div class="experience-shell">
+            <div class="experience-tabs" id="timeline-list" role="tablist" aria-label="Experience selector"></div>
+            <div class="experience-panel" id="experience-panel"></div>
+          </div>
+        </section>
+
+        <section class="section reveal" id="work">
+          <div class="section-head">
+            <p class="section-kicker">Featured Work</p>
+            <h2>Selected projects.</h2>
+          </div>
+          <div class="card-grid" id="project-grid"></div>
+        </section>
+
+        <section class="section reveal" id="publications">
+          <div class="section-head">
+            <p class="section-kicker">Publications</p>
+            <h2>Research and publication.</h2>
+          </div>
+          <div class="stack-list" id="publication-list"></div>
+        </section>
+
+        <section class="section reveal" id="skills">
+          <div class="section-head section-head-centered">
+            <p class="section-kicker">Skillset</p>
+            <h2>Select a category to explore my tools and technical strengths.</h2>
+          </div>
+          <div class="skills-shell">
+            <div class="skills-tab-row" id="skills-tab-row"></div>
+            <div class="skills-grid" id="skills-grid"></div>
+          </div>
+        </section>
+
+        <section class="section reveal" id="contact">
+          <div class="contact-card">
+            <p class="section-kicker">Let’s build</p>
+            <h2>Let’s build something useful.</h2>
+            <p id="contact-copy"></p>
+            <a id="contact-button" class="button button-primary" href="mailto:hello@example.com"
+              >Start a conversation</a
+            >
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
