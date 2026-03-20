@@ -90,36 +90,18 @@ const portfolioData = {
     "Python",
     "SQL",
     "LLMs",
-    "Transformers",
     "RAG",
     "OpenAI API",
     "LangChain",
-    "LangGraph",
     "FAISS",
-    "Pinecone",
-    "ChromaDB",
     "Vector Databases",
-    "Hybrid Search",
-    "Similarity Search",
     "Prompt Engineering",
     "Agentic AI",
-    "Multi-Agent Systems",
-    "Embeddings",
-    "Tool Calling",
-    "Function Calling",
-    "State Management",
     "PyTorch",
-    "TensorFlow",
     "Databricks",
     "Spark",
-    "BigQuery",
-    "Snowflake",
-    "Neo4j",
-    "Knowledge Graphs",
     "Power BI",
     "Data Engineering",
-    "MCP",
-    "A2A",
   ],
   projects: [
     {
@@ -523,20 +505,17 @@ function renderSocials() {
   const container = document.getElementById("profile-links");
   const primaryLinks = [
     {
-      label: "Say hello",
+      label: "Write email",
       href: `mailto:${portfolioData.email}`,
       icon: "email",
     },
-    {
-      label: "View resume",
-      href: portfolioData.resumeUrl,
-      icon: "resume",
-    },
-    ...portfolioData.socials.map((item) => ({
-      label: item.label,
-      href: item.href,
-      icon: item.label.toLowerCase(),
-    })),
+    ...portfolioData.socials
+      .filter((item) => item.label !== "Instagram")
+      .map((item) => ({
+        label: item.label,
+        href: item.href,
+        icon: item.label.toLowerCase(),
+      })),
   ];
 
   container.innerHTML = primaryLinks
