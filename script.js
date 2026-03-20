@@ -1,5 +1,4 @@
-const resumeUrl =
-  "https://b7718fad-f369-4b0b-9a96-8de1aeb91831.filesusr.com/ugd/5ca6a1_693eb80b239141b28e301bc653de8a86.pdf";
+const resumeUrl = "./AshU_Resume_ALML.pdf";
 
 const iconMap = {
   email: `
